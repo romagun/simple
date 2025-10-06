@@ -1,0 +1,36 @@
+.header{
+    border-bottom: 1px solid black;
+}
+
+.header__container{
+    padding-top: 28px;
+    padding-bottom: 28px;
+    display: flex;
+    justify-content: space-between;
+    
+}
+
+.header__nav{
+    display: flex;
+    gap: 60px;
+}
+
+.header__menu{
+    display: flex;
+    gap: 63px;
+    
+}
+
+.header__controls{
+    display: flex;
+    gap: 30px;
+}
+
+/* img{ 
+    height: 668px;
+    width: 500px;
+    top: 60px;
+    left: 459px;
+/* } */
+
+

@@ -1,0 +1,23 @@
+@media (max-width: 768px) {
+    [class*='__container'] {
+        max-width: 690px;
+    }
+
+    /* header */
+    .header{
+        position: relative;
+    }
+
+    .header__menu{
+        position: absolute;
+        top: 63px;
+        left: 50%;
+        transform: translateX(-50%)
+    }
+
+}
+
+.header__container{
+    padding-top: 11px;
+    padding-bottom: 11px;
+}
